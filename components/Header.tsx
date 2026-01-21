@@ -6,7 +6,7 @@ export default function Header() {
           <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-purple-600">
             <span className="font-bold text-white">CA</span>
           </div>
-          <h1 className="text-xl font-bold text-white">CA MONK</h1>
+          <h1 className="text-xl font-bold text-white">CA MONK </h1>
         </div>
         <nav className="hidden gap-8 md:flex">
           <a href="#" className="text-sm text-slate-300 hover:text-white transition">

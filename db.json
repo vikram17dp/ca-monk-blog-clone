@@ -1,0 +1,15 @@
+{
+  "blogs": [
+    {
+      "id": "1ec0",
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE,TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "content": "Full blog content...",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "date": "2026-01-21T08:43:50.800Z"
+    }
+  ]
+}
